@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Xiangtao Zhang"
-description              : "University of Electronic Science and Technology of China"
+description              : "UESTC"
 repository               : "Tao678/Tao678.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -21,7 +21,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Xiangtao Zhang (张向涛)"
+  name             : "Xiangtao Zhang<br>(张向涛)"
   avatar           : "images/android-chrome-512x512.png"
   bio              : "Ph.D. Student"
   location         : "Chengdu, China"
