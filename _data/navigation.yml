@@ -17,10 +17,10 @@ main:
 
   - title: "Academic Services"
     url: "/#-Academic Services"
-<!--
-  - title: "Invited Talks"
-    url: "/#-invited-talks"
 
-  - title: "Internships"
-    url: "/#-internships"
--->
+  # - title: "Invited Talks"
+  #  url: "/#-invited-talks"
+
+  # - title: "Internships"
+  #  url: "/#-internships"
+
