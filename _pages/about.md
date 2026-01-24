@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently pursuing my Ph.D. in the School of Information and Communication Engineering (SICE) at the University of Electronic Science and Technology of China (UESTC), under the supervision of [Prof. Le Zhang](https://scholar.google.com/citations?user=61LOyWUAAAAJ&hl=en). My research interests lie in federated learning and machine learning.
+I am currently pursuing my Ph.D. in the School of Information and Communication Engineering (SICE) at the University of Electronic Science and Technology of China (UESTC), under the supervision of [Prof. Le Zhang](https://scholar.google.com/citations?user=61LOyWUAAAAJ&hl=en). In addition, I have closely collaborated with [Prof. Yipeng Liu](https://scholar.google.com/citations?user=I9xbDjkAAAAJ&hl=en&oi=ao) and [Prof. Ce Zhu](https://scholar.google.com/citations?user=C7iZbYMAAAAJ&hl=en). My research interests lie in federated learning and machine learning.
 
 
 
@@ -37,7 +37,8 @@ I am currently pursuing my Ph.D. in the School of Information and Communication 
 - *2021.10* National Scholarship, Ministry of Education of China.
 
 # 📖 Educations
-- *2024.09 - Present*, Ph.D., SICE, University of Electronic Science and Technology of China (UESTC), Chengdu, China.  
+- *2024.09 - Present*, Ph.D., SICE, University of Electronic Science and Technology of China (UESTC), Chengdu, China.
+- *2022.09 - 2024.06*, M.S., SICE, University of Electronic Science and Technology of China (UESTC), Chengdu, China.  
 - *2018.09 - 2022.06*, B.S., SICE, University of Electronic Science and Technology of China (UESTC), Chengdu, China.  
 
 # Academic Services
