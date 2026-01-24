@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently pursuing my Ph.D. in the School of Information and Communication Engineering (SICE) at the University of Electronic Science and Technology of China (UESTC), under the supervision of [Prof. Le Zhang](https://scholar.google.com/citations?user=61LOyWUAAAAJ&hl=en). I received my B.E. degree from the same school in 2022. My research interests lie in federated learning and machine learning.
+I am currently pursuing my Ph.D. in the School of Information and Communication Engineering (SICE) at the University of Electronic Science and Technology of China (UESTC), under the supervision of [Prof. Le Zhang](https://scholar.google.com/citations?user=61LOyWUAAAAJ&hl=en). My research interests lie in federated learning and machine learning.
 
 
 
@@ -34,12 +34,15 @@ I am currently pursuing my Ph.D. in the School of Information and Communication 
 - [TS-RTPM-Net: Data-Driven Tensor Sketching for Efficient CP Decomposition](https://ieeexplore.ieee.org/abstract/document/10234702), Xingyu Cao, **Xiangtao Zhang**, Ce Zhu, Jiani Liu, Yipeng Liu, **IEEE TBD**, 2023.
 
 # 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2021.10* National Scholarship, Ministry of Education of China.
 
 # 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
+- *2024.09 - Present*, Ph.D., SICE, University of Electronic Science and Technology of China (UESTC), Chengdu, China.  
+- *2018.09 - 2022.06*, B.S., SICE, University of Electronic Science and Technology of China (UESTC), Chengdu, China.  
+
+# Academic Services
+- **Journals:** TIP, TPDS, TNNLS, TII, NN, TETCI
+- **Conferences:** CVPR, AAAI
 
 <!--
 # 💬 Invited Talks
