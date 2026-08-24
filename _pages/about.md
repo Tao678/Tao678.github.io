@@ -42,8 +42,8 @@ I am currently pursuing my Ph.D. in the School of Information and Communication 
 - *2018.09 - 2022.06*, B.S., SICE, University of Electronic Science and Technology of China (UESTC), Chengdu, China.  
 
 # Academic Services
-- **Journals:** TIP, TPDS, TNNLS, TII, NN, TETCI
-- **Conferences:** CVPR, AAAI
+- **Journals:** TIP, TPDS, TMM, TNNLS, TII, NN, TETCI
+- **Conferences:** CVPR, NeurIPS, AAAI
 
 <!--
 # 💬 Invited Talks
